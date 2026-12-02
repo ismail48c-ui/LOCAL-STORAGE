@@ -1,0 +1,11 @@
+localStorage.setItem("username", "Sufiyan");
+localStorage.setItem("age", "15");
+localStorage.setItem("city", "Karachi");
+let username = localStorage.getItem("username");
+let age = localStorage.getItem("age");
+let city = localStorage.getItem("city");
+console.log(username);
+console.log(age);
+console.log(city);
+localStorage.removeItem("age");
+localStorage.clear();
